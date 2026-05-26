@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header class="container">
+            <nav class="navbar">
+                <img src="images/image 1 (1).png" alt="Logo" class="logo">
+                <ul>
+                    <li>static</li>
+                    <li>relative</li>
+                    <li>absolute</li>
+                    <li>fixed</li>
+                    <li>sticky</li>
+                    <li>z-index</li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="showcase">
+            <div class="container">
+                <h1 class="section-title">Position</h1>
+                
+                <div class="position-container">
+                    <div class="pos-card">
+                        <div class="box-relative">relative</div>
+                        <div class="box-absolute square">absolute</div>
+                    </div>
+
+                    <div class="pos-card">
+                        <div class="box-relative">relative</div>
+                        <div class="box-absolute oval">absolute</div>
+                    </div>
+
+                    <div class="pos-card">
+                        <div class="box-relative border-blue">relative</div>
+                        <div class="box-absolute square">absolute</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <section class="information">
+            <div class="container">
+                <h1 class="section-title">Information</h1>
+                
+              <div class="info-grid">
+    <div class="info-item">
+        <h3>Static</h3>
+        <p>Position default holati static bu holatda top, left, right, bottom, z-index ishlamaydi</p>
+    </div>
+
+    <div class="info-item">
+        <h3>Relative</h3>
+        <div class="white-box">
+            <div class="box blue-box">Первый блок</div>
+            <div class="box green-box-rel">Второй</div>
+            <div class="box blue-box">Третий</div>
+            <div class="box blue-box">Четвёртый</div>
+        </div>
+    </div>
+
+    <div class="info-item">
+        <h3>Absolute</h3>
+        <div class="white-box abs-parent">
+            <div class="box red-dashed">One</div>
+            <div class="box red-dashed">Three</div>
+            <div class="box red-dashed">Four</div>
+            <div class="box green-box-abs">Two</div>
+        </div>
+        <p class="abs-text">position: absolute</p>
+    </div>
+</div>
+            </div>
+        </section>
+
+        <footer class="container footer-nav">
+            <img src="images/image 1 (1).png" alt="Logo" class="logo">
+            <div class="bottom-links">
+                <span>top</span>
+                <span>left</span>
+                <span>right</span>
+                <span>bottom</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
